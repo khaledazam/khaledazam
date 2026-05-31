@@ -1,129 +1,64 @@
-[<img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?fm=jpg&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29kaW5nfGVufDB8fDB8fHww&ixlib=rb-4.1.0&q=60&w=1200" alt="Khaled Azam - Frontend Developer" title="Visit my GitHub Profile" width="400"/>](https://github.com/khaledazam)
+# Hi there, I'm Khaled! 👋 🇪🇬
 
+I am a passionate **Full-Stack Software Engineer** dedicated to crafting premium, scalable, and highly interactive digital experiences. I specialize in the JavaScript/TypeScript ecosystem, building robust backend architectures and smooth, responsive frontend interfaces.
 
+- 🚀 Currently focused on building scalable SaaS platforms and real-time applications.
+- 🛠️ Expert in integrating cloud architectures, payment gateways, and third-party integrations (OAuth, Stripe, WebSockets).
+- 🎨 Committed to clean code, performance optimization, and premium user experiences.
 
-![visitors](https://vbr.nathanchung.dev/badge?page_id=Raymo111.Raymo111&color=00cf00)
+---
 
-*𝙻𝚊𝚜𝚝 𝚖𝚊𝚗𝚞𝚊𝚕𝚕𝚢 𝚞𝚙𝚍𝚊𝚝𝚎𝚍:* `2025-9-27` <!-- TODO: automate this -->
-<!--
-**Sir.duckld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🛠️ Technologies & Tools
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-<!--
 <table>
-	<tr>
-	</tr>
-	<tr>
-		<th>
-			<h2><code>𝚂𝚙𝚎𝚌𝚒𝚊𝚕</code>: 𝙸'𝚖 𝚙𝚊𝚛𝚝𝚒𝚌𝚒𝚙𝚊𝚝𝚒𝚗𝚐 𝚒𝚗 𝙷𝚊𝚌𝚔𝚝𝚘𝚋𝚎𝚛𝚏𝚎𝚜𝚝!</h2>
-			𝙰𝚗𝚢𝚘𝚗𝚎 𝚠𝚑𝚘 𝚠𝚊𝚗𝚝𝚜 𝚝𝚘 𝚒𝚜 𝚠𝚎𝚕𝚌𝚘𝚖𝚎 𝚝𝚘 𝚙𝚊𝚛𝚝𝚒𝚌𝚒𝚙𝚊𝚝𝚎! 𝙹𝚞𝚜𝚝 𝚜𝚒𝚐𝚗 𝚞𝚙 𝚊𝚝 <a href="https://hacktoberfest.digitalocean.com/">𝚑𝚝𝚝𝚙𝚜://𝚑𝚊𝚌𝚔𝚝𝚘𝚋𝚎𝚛𝚏𝚎𝚜𝚝.𝚍𝚒𝚐𝚒𝚝𝚊𝚕𝚘𝚌𝚎𝚊𝚗.𝚌𝚘𝚖/</a>.
-				<br>𝙱𝚊𝚜𝚒𝚌𝚊𝚕𝚕𝚢, 𝚖𝚊𝚔𝚎 𝟺 𝙿𝚁𝚜 𝚝𝚘 𝙶𝚒𝚝𝙷𝚞𝚋 𝚛𝚎𝚙𝚘𝚜 𝚊𝚗𝚍 𝚐𝚎𝚝 𝚝𝚑𝚎𝚖 𝚖𝚎𝚛𝚐𝚎𝚍 𝚘𝚛 𝚝𝚊𝚐𝚐𝚎𝚍 <code>hacktoberfest-accepted</code> 𝚠𝚒𝚕𝚕 𝚐𝚎𝚝 𝚌𝚘𝚘𝚕&nbsp𝚜𝚠𝚊𝚐!
-		</th>
-	</tr>
-	<tr>
-		<td>
-				<b>𝙻𝚒𝚜𝚝 𝚘𝚏 𝚖𝚢 𝚛𝚎𝚙𝚘𝚜 𝚙𝚊𝚛𝚝𝚒𝚌𝚒𝚙𝚊𝚝𝚒𝚗𝚐 𝚒𝚗 𝚝𝚑𝚒𝚜 𝚊𝚠𝚎𝚜𝚘𝚖𝚎 𝚎𝚟𝚎𝚗𝚝:<b>
-				<ul>
-					<li><a href="https://github.com/Raymo111/emoji">𝚁𝚊𝚢𝚖𝚘𝟷𝟷𝟷/𝚎𝚖𝚘𝚓𝚒</a></li>
-					<li><a href="https://github.com/Raymo111/drracket-customization">𝚁𝚊𝚢𝚖𝚘𝟷𝟷𝟷/𝚍𝚛𝚛𝚊𝚌𝚔𝚎𝚝-𝚌𝚞𝚜𝚝𝚘𝚖𝚒𝚣𝚊𝚝𝚒𝚘𝚗</a></li>
-					<li><a href="https://github.com/Raymo111/i3lock-color">𝚁𝚊𝚢𝚖𝚘𝟷𝟷𝟷/𝚒𝟹𝚕𝚘𝚌𝚔-𝚌𝚘𝚕𝚘𝚛</a></li>
-				</ul>
-		</td>
-	</tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h4>⚡ Frontend Development</h4>
+      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+      <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
+      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
+      <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
+    </td>
+    <td valign="top" width="50%">
+      <h4>⚙️ Backend & Database</h4>
+      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
+      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" />
+      <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="50%">
+      <h4>☁️ Cloud & DevOps</h4>
+      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
+      <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=aws-lambda&logoColor=white" />
+      <img src="https://img.shields.io/badge/Serverless-FD5750?style=flat-square&logo=serverless&logoColor=white" />
+    </td>
+    <td valign="top" width="50%">
+      <h4>🧩 Integrations & APIs</h4>
+      <img src="https://img.shields.io/badge/Clerk_Auth-6C47FF?style=flat-square&logo=clerk&logoColor=white" />
+      <img src="https://img.shields.io/badge/Stripe-008F81?style=flat-square&logo=stripe&logoColor=white" />
+      <img src="https://img.shields.io/badge/Google_Calendar_API-4285F4?style=flat-square&logo=google-calendar&logoColor=white" />
+      <img src="https://img.shields.io/badge/Web_Push-FF6F00?style=flat-square&logo=pwa&logoColor=white" />
+    </td>
+  </tr>
 </table>
--->
-# Hi there, I'm Khaled 👋
-
-I'm a **Full-Stack JavaScript Developer** (focus on Front-End) passionate about building interactive and high-performance web apps.  
-I enjoy creating modern, responsive UIs and scalable back-end systems.
 
 ---
 
-### 🛠️ Front-End Tech
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS3" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" alt="TypeScript" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" alt="Next.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redux/redux-original.svg" alt="Redux" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" alt="Bootstrap" width="40" height="40"/>
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.15.1/icons/tailwindcss/tailwindcss-plain.svg" alt="Tailwind CSS" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sass/sass-original.svg" alt="Sass" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/materialui/materialui-original.svg" alt="Material-UI" width="40" height="40"/>
-</p>
-
-*(AJAX is part of my skillset as well)*
+### 🌟 Project Highlights & Experience
+- **Real-Time Platforms (WebSockets):** Experienced in engineering live-chat and notification engines using Socket.io, fallback notifications, and push messages.
+- **SaaS Billing:** Built secure subscription packages and dynamic checkout flows integrated with Stripe API and promotional coupon modules.
+- **Advanced Auth (RBAC):** Implementing multi-tenant access controls, middleware routing, and role-based metadata permissions using Clerk.
+- **AWS Serverless Architectures:** Designing backend controllers deployed via Serverless framework and AWS Lambda, integrated with cloud-optimized databases.
 
 ---
 
-### ⚙️ Back-End Tech (MERN & more)
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg" alt="Express" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="40" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongoose/mongoose-original.svg" alt="Mongoose" width="40" height="40"/>
+### 📫 Connect with Me
+- 📧 Email: khaled141ma@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/khaled-azam-a37a76303
 
-- 🤞 𝙾𝚗𝚎 𝚍𝚊𝚢 𝙸 𝚑𝚘𝚙𝚎 𝚝𝚘...
-	- 𝙶𝚘 𝚜𝚔𝚢𝚍𝚒𝚟𝚒𝚗𝚐!
-  
-## 📜 𝙻𝚒𝚜𝚝 𝚘𝚏 𝚖𝚢 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜
-(𝚊𝚗𝚍 𝚊 𝚏𝚎𝚠 𝚜𝚒𝚍𝚎 𝚙𝚛𝚘𝚓𝚎𝚌𝚝𝚜 𝚝𝚑𝚊𝚝 𝙸 𝚋𝚞𝚒𝚕𝚝 𝚏𝚘𝚛 𝚏𝚞𝚗 𝚘𝚛 𝚕𝚎𝚊𝚛𝚗𝚒𝚗𝚐)
-
-### 𝙵𝚞𝚕𝚕-𝚂𝚝𝚊𝚌𝚔 𝚆𝚎𝚋 𝙰𝚙𝚙𝚜
-- **Student Attendance System** — Arabic web app for teachers & supervisors  
-  - Integrated with **SharePoint API & OneDrive Excel**  
-  - Auto-generated attendance & behavior reports
-- **Interactive 3D Portfolio** — Built with **Three.js + Next.js**  
-  - Showcases projects and animations with smooth performance
-
-### 𝙵𝚛𝚘𝚗𝚝-𝙴𝚗𝚍 𝙿𝚛𝚘𝚓𝚎𝚌𝚝𝚜
-- **E-Commerce Storefront** — React + Redux + Tailwind  
-  - Dynamic cart, product filters, responsive UI
-- **Dashboard & Analytics** — Next.js + Material-UI  
-  - Real-time charts and data visualization
-
-### 𝙱𝚊𝚌𝚔-𝙴𝚗𝚍 𝚂𝚎𝚛𝚟𝚒𝚌𝚎𝚜
-- **Real-time Chat App** — Node.js + Socket.IO + MongoDB  
-  - Supports rooms, private messaging, and notifications
-- **REST API Boilerplate** — Express + Prisma + PostgreSQL  
-  - Clean architecture (MVC), ready for production
-
-### 𝚃𝚘𝚘𝚕𝚜 / 𝙲𝚘𝚗𝚌𝚎𝚙𝚝𝚜
-- Git · GitHub · Agile · Jira · Postman · DevOps basics  
-- Design Patterns, **MVC** & **Microservices** architecture
-
-## 🏆 Achievements
-- Built and deployed multiple **Full-Stack MERN** applications
-- Experienced in **React, Next.js, TypeScript** for high-performance UIs
-- Hands-on with **Node.js, Express, MongoDB, Prisma** back-end
-- Familiar with **MVC** & **Microservices** architecture patterns
-- 
-## 🚀 What I'm Working On
-- Building real-time apps with **Socket.IO & MongoDB**
-- Improving my **MERN stack** skills and exploring **DevOps basics**
-- Contributing to open-source projects
-- 
-## 📊 GitHub Stats
-![Khaled's GitHub stats](https://github-readme-stats.vercel.app/api?username=khaledazam&show_icons=true&theme=tokyonight)
-
-
-## 📫 How to reach me
-[<img src="https://raw.githubusercontent.com/Raymo111/Raymo111/master/socials/linkedin.png" height="40em" alt="LinkedIn" title="LinkedIn"/>](https://www.linkedin.com/in/khaled-azam-a37a76303)
-[<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/facebook.svg" height="40em" alt="Facebook" title="Facebook"/>](https://web.facebook.com/khaled.azam.710171/)
-[<img src="https://raw.githubusercontent.com/Raymo111/Raymo111/master/socials/instagram.svg" height="40em" alt="Instagram" title="Instagram"/>](https://www.instagram.com/sir.duckld/)
-[<img src="https://raw.githubusercontent.com/simple-icons/simple-icons/develop/icons/gmail.svg" height="40em" alt="Email" title="Email"/>](mailto:khaled141ma@gmail.com)
-
-
+*“Bringing premium aesthetics and robust architecture together, one commit at a time.”* 🇪🇬
