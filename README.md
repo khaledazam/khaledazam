@@ -1,16 +1,20 @@
-# Khaled Azam
+<p align="center">
+  <img src="./assets/engineering-hero.svg" alt="Khaled Azam — Full-Stack Software Engineer. Engineering software, solving real problems." width="100%">
+</p>
 
-**Full-Stack Software Engineer · Business Systems & Digital Solutions**
+I build **full-stack business systems** across web, mobile and desktop, turning complex operational workflows into reliable software. My focus is ERP, inventory, POS, real-time applications and integrations that solve real business problems.
 
-I turn complex business workflows into practical software across the web, mobile and desktop. My work focuses on ERP, inventory and POS systems, connected operations, reliable data flows, and thoughtful user experiences.
-
-[LinkedIn](https://www.linkedin.com/in/khaled-azam-a37a76303) · [Email](mailto:khaled141ma@gmail.com) · [Repositories](https://github.com/khaledazam?tab=repositories)
-
-*Open to remote opportunities and relocation.*
+<p align="center">
+  <a href="https://www.linkedin.com/in/khaled-azam-a37a76303"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:khaled141ma@gmail.com"><strong>Email</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/khaledazam?tab=repositories"><strong>Explore repositories</strong></a>
+  <br>
+  <sub>Open to remote opportunities and relocation</sub>
+</p>
 
 ---
 
-## Selected work
+## Selected engineering projects
 
 | Project | Business challenge & engineering focus |
 | :--- | :--- |
@@ -22,7 +26,13 @@ I turn complex business workflows into practical software across the web, mobile
 
 Additional work in private repositories includes retail and hospitality POS, financial ERP, biometric attendance integration, and an Arabic food-delivery **client preview**. Private repository links and internal implementation details are omitted.
 
-## Engineering approach
+### Architecture spotlight — BENAA ERP
+
+<p align="center">
+  <img src="./assets/benaa-system-flow.svg" alt="Conceptual BENAA architecture: warehouse web and mobile apps, scoped API, warehouse data, operations and insights." width="100%">
+</p>
+
+## Engineering problem solving
 
 | Challenge | Approach |
 | :--- | :--- |
@@ -37,12 +47,14 @@ Additional work in private repositories includes retail and hospitality POS, fin
 
 ## Technical toolkit
 
-- **Web:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, TanStack Query, Redux Toolkit
-- **Backend:** Node.js, Express, REST APIs, WebSockets / Socket.IO, authentication and authorization
-- **Data:** PostgreSQL, MongoDB, Prisma, SQLite, Supabase
-- **Cross-platform:** Flutter, React Native, Electron, progressive web apps
-- **Quality & delivery:** Git, Docker, Vitest, Playwright, Vercel, Render
-- **Integrations:** AI-assisted workflows, notifications, barcode / QR scanning, and third-party APIs
+| Engineering domain | Technologies |
+| :--- | :--- |
+| **Frontend** | TypeScript, JavaScript, React, Next.js, Tailwind CSS, TanStack Query, Redux Toolkit |
+| **Backend** | Node.js, Express, REST APIs, WebSockets / Socket.IO, authentication and authorization |
+| **Data** | PostgreSQL, MongoDB, Prisma, SQLite, Supabase |
+| **Mobile & desktop** | Flutter, React Native, Electron, progressive web apps |
+| **Quality & delivery** | Git, Docker, Vitest, Playwright, Vercel, Render |
+| **Integrations** | AI-assisted workflows, notifications, barcode / QR scanning, and third-party APIs |
 
 I value clear documentation, reliable implementation and honest attribution. Where projects build on open-source foundations, the original authors and licenses are credited in the relevant repositories.
 
