@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="200" viewBox="0 0 1160 200" role="img" aria-labelledby="title desc">
+<title id="title">Warehouse system — conceptual data flow</title>
+<desc id="desc">Web and warehouse mobile applications communicate with an authorized API, which manages central catalog data and warehouse balances for stock operations and business insights. Animated dots indicate data flow.</desc>
+<defs>
+ <linearGradient id="background" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#0B1724"/><stop offset="1" stop-color="#103035"/></linearGradient>
+ <style>.sans{font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}.mono{font-family:Consolas,'Liberation Mono',monospace}@media(prefers-reduced-motion:reduce){.motion{display:none}}</style>
+</defs>
+<rect x="1" y="1" width="1158" height="198" rx="16" fill="url(#background)" stroke="#315160"/>
+<text x="27" y="32" class="mono" font-size="12" letter-spacing="1.5" fill="#7AE8D2">BENAA ERP / CONCEPTUAL SYSTEM FLOW</text>
+<g fill="none" stroke="#7AE8D2" stroke-opacity=".47" stroke-width="1.6" stroke-linecap="round">
+ <path d="M270 107H314m-6-5 6 5-6 5"/><path d="M556 107H600m-6-5 6 5-6 5"/><path d="M842 107H886m-6-5 6 5-6 5"/>
+</g>
+<g class="motion" fill="#A4FFE5">
+ <circle r="3.5"><animateMotion path="M270 107H312" dur="1.7s" repeatCount="indefinite"/></circle>
+ <circle r="3.5"><animateMotion path="M556 107H598" dur="1.7s" begin=".55s" repeatCount="indefinite"/></circle>
+ <circle r="3.5"><animateMotion path="M842 107H884" dur="1.7s" begin="1.1s" repeatCount="indefinite"/></circle>
+</g>
+<g class="sans" font-size="18" font-weight="600" fill="#F0F6FC">
+ <g transform="translate(28 55)"><rect width="242" height="104" rx="10" fill="#142534" stroke="#334D5E"/><rect x="14" y="13" width="24" height="24" rx="5" fill="#1C4650"/><g stroke="#7AE8D2" stroke-width="1.5" fill="none"><rect x="18" y="19" width="11" height="7" rx="1"/><rect x="28" y="17" width="6" height="14" rx="1"/></g><text x="14" y="61">Web &amp; mobile</text><text x="14" y="82" font-size="13" font-weight="400" fill="#A9C0CE">Field teams &amp; dashboards</text></g>
+ <g transform="translate(314 55)"><rect width="242" height="104" rx="10" fill="#163337" stroke="#61B9AC"/><rect x="14" y="13" width="24" height="24" rx="5" fill="#205659"/><g stroke="#7AE8D2" stroke-width="1.5" fill="none" stroke-linejoin="round"><path d="M26 17l8 4v5c0 4-5 7-8 9-3-2-8-5-8-9v-5z"/><path d="M22 26l3 3 5-6"/></g><text x="14" y="61">Scoped API</text><text x="14" y="82" font-size="13" font-weight="400" fill="#A9C0CE">Authorization &amp; business logic</text></g>
+ <g transform="translate(600 55)"><rect width="242" height="104" rx="10" fill="#142534" stroke="#334D5E"/><rect x="14" y="13" width="24" height="24" rx="5" fill="#1C4650"/><g stroke="#7AE8D2" stroke-width="1.5" fill="none"><ellipse cx="26" cy="20" rx="7" ry="3"/><path d="M19 20v12c0 4 14 4 14 0V20m-14 6c0 4 14 4 14 0"/></g><text x="14" y="61">Warehouse data</text><text x="14" y="82" font-size="13" font-weight="400" fill="#A9C0CE">Catalog &amp; stock balances</text></g>
+ <g transform="translate(886 55)"><rect width="246" height="104" rx="10" fill="#142534" stroke="#334D5E"/><rect x="14" y="13" width="24" height="24" rx="5" fill="#1C4650"/><path d="M19 30V24m7 6V19m7 11V15" stroke="#7AE8D2" stroke-width="2" stroke-linecap="round"/><text x="14" y="61">Operations &amp; insights</text><text x="14" y="82" font-size="13" font-weight="400" fill="#A9C0CE">Stock movement &amp; reporting</text></g>
+</g>
+<text x="27" y="181" class="mono" font-size="11" fill="#90ACB8">One company · multiple warehouses · connected workflows</text>
+</svg>
