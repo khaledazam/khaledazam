@@ -1,64 +1,48 @@
-# Hi there, I'm Khaled! 👋 🇪🇬
+# Khaled Azam
 
-I am a passionate **Full-Stack Software Engineer** dedicated to crafting premium, scalable, and highly interactive digital experiences. I specialize in the JavaScript/TypeScript ecosystem, building robust backend architectures and smooth, responsive frontend interfaces.
+**Full-Stack Software Engineer · Business Systems & Digital Solutions**
 
-- 🚀 Currently focused on building scalable SaaS platforms and real-time applications.
-- 🛠️ Expert in integrating cloud architectures, payment gateways, and third-party integrations (OAuth, Stripe, WebSockets).
-- 🎨 Committed to clean code, performance optimization, and premium user experiences.
+I turn complex business workflows into practical software across the web, mobile and desktop. My work focuses on ERP, inventory and POS systems, connected operations, reliable data flows, and thoughtful user experiences.
 
----
+[LinkedIn](https://www.linkedin.com/in/khaled-azam-a37a76303) · [Email](mailto:khaled141ma@gmail.com) · [Repositories](https://github.com/khaledazam?tab=repositories)
 
-### 🛠️ Technologies & Tools
-
-<table>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>⚡ Frontend Development</h4>
-      <img src="https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
-      <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat-square&logo=redux&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" />
-      <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <h4>⚙️ Backend & Database</h4>
-      <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" />
-      <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-      <img src="https://img.shields.io/badge/Amazon_DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" />
-      <img src="https://img.shields.io/badge/Socket.io-010101?style=flat-square&logo=socketdotio&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td valign="top" width="50%">
-      <h4>☁️ Cloud & DevOps</h4>
-      <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazon-aws&logoColor=white" />
-      <img src="https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat-square&logo=aws-lambda&logoColor=white" />
-      <img src="https://img.shields.io/badge/Serverless-FD5750?style=flat-square&logo=serverless&logoColor=white" />
-    </td>
-    <td valign="top" width="50%">
-      <h4>🧩 Integrations & APIs</h4>
-      <img src="https://img.shields.io/badge/Clerk_Auth-6C47FF?style=flat-square&logo=clerk&logoColor=white" />
-      <img src="https://img.shields.io/badge/Stripe-008F81?style=flat-square&logo=stripe&logoColor=white" />
-      <img src="https://img.shields.io/badge/Google_Calendar_API-4285F4?style=flat-square&logo=google-calendar&logoColor=white" />
-      <img src="https://img.shields.io/badge/Web_Push-FF6F00?style=flat-square&logo=pwa&logoColor=white" />
-    </td>
-  </tr>
-</table>
+*Open to remote opportunities and relocation.*
 
 ---
 
-### 🌟 Project Highlights & Experience
-- **Real-Time Platforms (WebSockets):** Experienced in engineering live-chat and notification engines using Socket.io, fallback notifications, and push messages.
-- **SaaS Billing:** Built secure subscription packages and dynamic checkout flows integrated with Stripe API and promotional coupon modules.
-- **Advanced Auth (RBAC):** Implementing multi-tenant access controls, middleware routing, and role-based metadata permissions using Clerk.
-- **AWS Serverless Architectures:** Designing backend controllers deployed via Serverless framework and AWS Lambda, integrated with cloud-optimized databases.
+## Selected work
 
----
+| Project | Business challenge & engineering focus |
+| :--- | :--- |
+| **BENAA — Warehouse ERP** · [Backend](https://github.com/khaledazam/_benaa) · [Mobile](https://github.com/khaledazam/Benaa_App) | Coordinate inventory across a company's warehouses and field teams. Adapted an open-source inventory system for construction workflows, with mobile APIs and multi-device synchronization; developed a Flutter warehouse application for stock operations and local storage. |
+| **[Apple King](https://github.com/khaledazam/apple-king)** | Keep the retail catalog accessible independently of the local POS. A decoupled Next.js storefront with a read-only catalog integration, product variants, and QR-accessible installment inquiries. |
+| **[Raven Gym](https://github.com/khaledazam/raven-gym)** | Connect a customer-facing digital experience to gym operations, including database-driven schedules and pricing, responsive interfaces, interactive visuals and structured SEO. |
+| **[Creative Media](https://github.com/khaledazam/creative-media)** | Adapt a project-management and CRM platform to business workflows, with lead tracking, team coordination, client-facing experiences and operational dashboards. |
+| **[Maysora Group](https://github.com/khaledazam/maysora)** | Unify multiple service divisions under a corporate digital experience, with service information, booking-related flows and administrative controls. |
 
-### 📫 Connect with Me
-- 📧 Email: khaled141ma@gmail.com
-- 💼 LinkedIn: www.linkedin.com/in/khaled-azam-a37a76303
+Additional work in private repositories includes retail and hospitality POS, financial ERP, biometric attendance integration, and an Arabic food-delivery **client preview**. Private repository links and internal implementation details are omitted.
 
-*“Bringing premium aesthetics and robust architecture together, one commit at a time.”* 🇪🇬
+## Engineering approach
+
+| Challenge | Approach |
+| :--- | :--- |
+| Inventory consistency | Model per-warehouse stock, reservations and controlled transfer workflows. |
+| Intermittent connectivity | Design local persistence, offline-aware interfaces and explicit synchronization. |
+| Access to business data | Use server-side authorization, role-based access and least-privilege integrations. |
+| Connected business operations | Integrate APIs, real-time events and hardware-backed workflows where appropriate. |
+| Retried or duplicate actions | Design idempotent operations and reconciliation to protect transaction integrity. |
+| Legacy data migration | Extract, validate and reconcile records before importing them into a new system. |
+| Data integrity & quality | Validate business rules, handle failures explicitly, and test critical user journeys. |
+| Operational complexity | Translate domain requirements into clear interfaces, workflows and maintainable modules. |
+
+## Technical toolkit
+
+- **Web:** TypeScript, JavaScript, React, Next.js, Tailwind CSS, TanStack Query, Redux Toolkit
+- **Backend:** Node.js, Express, REST APIs, WebSockets / Socket.IO, authentication and authorization
+- **Data:** PostgreSQL, MongoDB, Prisma, SQLite, Supabase
+- **Cross-platform:** Flutter, React Native, Electron, progressive web apps
+- **Quality & delivery:** Git, Docker, Vitest, Playwright, Vercel, Render
+- **Integrations:** AI-assisted workflows, notifications, barcode / QR scanning, and third-party APIs
+
+I value clear documentation, reliable implementation and honest attribution. Where projects build on open-source foundations, the original authors and licenses are credited in the relevant repositories.
+
